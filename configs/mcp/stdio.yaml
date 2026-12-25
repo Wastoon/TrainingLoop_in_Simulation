@@ -1,0 +1,7 @@
+transport: stdio
+server_name: roboticx-g1-harness
+host: 127.0.0.1
+port: 8765
+path: /mcp
+max_history_image_steps: 3
+enable_skill_resources: true

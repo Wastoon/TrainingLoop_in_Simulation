@@ -1,0 +1,12 @@
+scene_id: usd_3fo4_studio
+display_name: "OpenUSD Studio (3FO4K5IX34GN)"
+pbr_glb_dir: "~/w23_multiscene/pbr_glb/usd_studio_hydrated_pbr"
+pbr_glb_dir_env: STUDIO_PBR_DIR
+compiled_scene_dir: "~/w28_zero_id/assets_compiled/usd_3fo4_studio_v2"
+compiled_scene_dir_env: STUDIO_COMPILED_DIR
+hdri_path: "~/w27_cycles/scenes/3FO4K5IX34GN/limpopo_golf_course_4k.hdr"
+hdri_path_env: STUDIO_HDRI_PATH
+static_visual_euler_deg: [0.0, 0.0, 0.0]
+use_static_collision_boxes: true
+robot_spawn_xyz: [0.0, 0.0, 0.79]
+robot_spawn_yaw_rad: 0.0

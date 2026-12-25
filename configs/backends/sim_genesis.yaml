@@ -1,0 +1,34 @@
+backend: sim_genesis
+mode: mock
+dds:
+  domain_id: 0
+  network_interface: lo
+  lowstate_topic: rt/lowstate
+  arm_sdk_topic: rt/arm_sdk
+  sport_state_topic: rt/sportmodestate
+  hand_type: inspire_5finger
+  inspire_cmd_topic: rt/inspire/cmd
+  inspire_state_topic: rt/inspire/state
+  control_hz: 50.0
+  timeout_s: 0.2
+assets:
+  usd_path: null
+  mjcf_path: assets/g1_29dof/mjcf/g1_29dof_tabletop_scene.xml
+  camera_extrinsics_path: assets/g1_29dof/cameras/wrist_cameras_extrinsics.json
+s0_wbc:
+  enabled: true
+  policy_name: g1_29dof_standing_wbc_v1
+  checkpoint_path: null
+  lower_body_locked: true
+sim:
+  headless: true
+  use_rtx_cameras: false
+  physics_dt: 0.002
+  render_dt: 0.02
+  backend_device: gpu
+  renderer: rasterizer
+  n_envs: 1
+  use_pbr: true
+  antialiasing: false
+  domain_randomization: false
+

@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "g1-harness-local-stdio": {
+      "transport": "stdio",
+      "command": "python3",
+      "args": [
+        "scripts/phase3/run_mcp_server.py",
+        "--transport",
+        "stdio",
+        "--backend",
+        "sim_mujoco"
+      ],
+      "env": {
+        "PYTHONPATH": "src"
+      },
+      "description": "Local stdio MCP server for DeepSeek Harness interactive debugging and trace replay."
+    },
+    "g1-harness-remote-http": {
+      "transport": "streamable-http",
+      "url": "http://<YOUR_DEVBOX_IP>:8765/mcp",
+      "description": "Remote GPU DevBox streamable-http MCP server for Isaac Lab / MuJoCo-Warp & batch training."
+    }
+  }
+}

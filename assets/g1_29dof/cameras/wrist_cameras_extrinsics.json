@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "convention": "opengl_camera_minus_z_forward_plus_y_up",
+  "cameras": [
+    {
+      "name": "head_rgbd",
+      "parent_link": "torso_link",
+      "position_xyz": [0.06, 0.0, 0.42],
+      "quaternion_wxyz_opengl": [0.579228, 0.405580, -0.405580, -0.579228],
+      "fov_y_deg": 58.0,
+      "width": 640,
+      "height": 480,
+      "fx": 432.517,
+      "fy": 432.517,
+      "cx": 320.0,
+      "cy": 240.0
+    },
+    {
+      "name": "left_wrist_rgbd",
+      "parent_link": "left_wrist_yaw_link",
+      "position_xyz": [0.04, 0.0, -0.02],
+      "quaternion_wxyz_opengl": [0.707107, 0.0, 0.0, -0.707107],
+      "fov_y_deg": 62.0,
+      "width": 640,
+      "height": 480,
+      "fx": 399.908,
+      "fy": 399.908,
+      "cx": 320.0,
+      "cy": 240.0
+    },
+    {
+      "name": "right_wrist_rgbd",
+      "parent_link": "right_wrist_yaw_link",
+      "position_xyz": [0.04, 0.0, -0.02],
+      "quaternion_wxyz_opengl": [0.707107, 0.0, 0.0, -0.707107],
+      "fov_y_deg": 62.0,
+      "width": 640,
+      "height": 480,
+      "fx": 399.908,
+      "fy": 399.908,
+      "cx": 320.0,
+      "cy": 240.0
+    }
+  ]
+}

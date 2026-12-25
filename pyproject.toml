@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roboticx-sim-harness"
+version = "0.1.0"
+description = "Agentic Harness training flywheel for Unitree G1 (29-DOF) open-world manipulation"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.0",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "ruff>=0.4",
+]
+mcp = [
+    "fastmcp>=0.4",
+]
+sim-mujoco = [
+    "mujoco>=3.1",
+]
+sim-genesis = [
+    "genesis-world>=0.2",
+]
+planning = [
+    "pin>=2.7",
+    "pin-pink>=3.0",
+]
+training = [
+    "h5py>=3.10",
+    "lerobot>=0.1",
+]
+real-g1 = [
+    "cyclonedds>=0.10",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"

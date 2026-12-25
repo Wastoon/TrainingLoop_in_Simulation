@@ -1,0 +1,11 @@
+provider: openai_internal
+protocol: openai_compatible
+base_url: http://127.0.0.1:8080/v1
+base_url_env: OPENAI_INTERNAL_BASE_URL
+model: internal-vlm
+model_env: OPENAI_INTERNAL_MODEL
+api_key_env: OPENAI_INTERNAL_API_KEY
+supports_vision: true
+temperature: 0.2
+max_tokens: 2048
+timeout_s: 90.0

@@ -1,0 +1,69 @@
+name: g1_29dof
+dof_total: 29
+lower_body_dof: 12
+upper_body_dof: 17
+arm_sdk_weight_index: 29
+control_hz: 50.0
+
+safety_limits:
+  max_arm_reach_m: 0.45
+  max_single_arm_payload_kg: 2.0
+  max_torque_ratio: 0.90
+  max_com_horizontal_offset_m: 0.12
+  max_history_image_steps: 3
+  max_weight_ramp_rate_per_s: 2.0
+
+camera_extrinsics_path: assets/g1_29dof/cameras/wrist_cameras_extrinsics.json
+
+joints:
+  lower_body_s0_isolated:
+    - left_hip_pitch_joint
+    - left_hip_roll_joint
+    - left_hip_yaw_joint
+    - left_knee_joint
+    - left_ankle_pitch_joint
+    - left_ankle_roll_joint
+    - right_hip_pitch_joint
+    - right_hip_roll_joint
+    - right_hip_yaw_joint
+    - right_knee_joint
+    - right_ankle_pitch_joint
+    - right_ankle_roll_joint
+  waist:
+    - waist_yaw_joint
+    - waist_roll_joint
+    - waist_pitch_joint
+  left_arm:
+    - left_shoulder_pitch_joint
+    - left_shoulder_roll_joint
+    - left_shoulder_yaw_joint
+    - left_elbow_joint
+    - left_wrist_roll_joint
+    - left_wrist_pitch_joint
+    - left_wrist_yaw_joint
+  right_arm:
+    - right_shoulder_pitch_joint
+    - right_shoulder_roll_joint
+    - right_shoulder_yaw_joint
+    - right_elbow_joint
+    - right_wrist_roll_joint
+    - right_wrist_pitch_joint
+    - right_wrist_yaw_joint
+
+upper_body_gains:
+  waist:
+    kp: 120.0
+    kd: 6.0
+    torque_limit_nm: 88.0
+  shoulder:
+    kp: 60.0
+    kd: 3.0
+    torque_limit_nm: 25.0
+  elbow:
+    kp: 50.0
+    kd: 2.5
+    torque_limit_nm: 25.0
+  wrist:
+    kp: 30.0
+    kd: 1.5
+    torque_limit_nm: 10.0

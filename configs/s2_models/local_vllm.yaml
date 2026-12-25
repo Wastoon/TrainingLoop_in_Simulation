@@ -1,0 +1,11 @@
+provider: local_vllm
+protocol: openai_compatible
+base_url: http://127.0.0.1:8000/v1
+base_url_env: LOCAL_VLLM_BASE_URL
+model: Qwen/Qwen2-VL-7B-Instruct
+model_env: LOCAL_VLLM_MODEL
+api_key_env: LOCAL_VLLM_API_KEY
+supports_vision: true
+temperature: 0.2
+max_tokens: 2048
+timeout_s: 120.0

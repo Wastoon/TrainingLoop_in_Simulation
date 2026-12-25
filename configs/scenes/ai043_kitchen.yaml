@@ -1,0 +1,11 @@
+scene_id: ai043_kitchen
+display_name: "Nordic Kitchen (AI043_001)"
+pbr_glb_dir: "~/w23_multiscene/pbr_glb/ai043_kitchen"
+pbr_glb_dir_env: AI043_PBR_DIR
+compiled_scene_dir: "~/w28_zero_id/assets_compiled/ai043_kitchen_v2"
+compiled_scene_dir_env: AI043_COMPILED_DIR
+static_visual_euler_deg: [0.0, 0.0, 0.0]
+use_static_collision_boxes: true
+use_coacd_for_dynamic: false
+robot_spawn_xyz: [-0.75, 2.65, 0.79]
+robot_spawn_yaw_rad: 1.5708
